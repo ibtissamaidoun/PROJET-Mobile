@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:background="@color/background"
+    android:gravity="center">
+
+    <!-- Titre -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/titre"
+        android:textSize="24sp"
+        android:textColor="@color/primary"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Premier nombre -->
+    <TextView
+        android:id="@+id/tvNumber1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0"
+        android:textSize="48sp"
+        android:textColor="@color/text_primary"
+        android:textStyle="bold"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Symbole d'opération -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="?"
+        android:textSize="32sp"
+        android:textColor="@color/text_secondary"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Deuxième nombre -->
+    <TextView
+        android:id="@+id/tvNumber2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0"
+        android:textSize="48sp"
+        android:textColor="@color/text_primary"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Boutons des opérations -->
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="24dp">
+
+        <Button
+            android:id="@+id/btnAddition"
+            android:layout_width="80dp"
+            android:layout_height="60dp"
+            android:text="@string/btn_addition"
+            android:textSize="20sp"
+            android:backgroundTint="@color/button_operation"
+            android:layout_marginEnd="8dp"/>
+
+        <Button
+            android:id="@+id/btnSoustraction"
+            android:layout_width="80dp"
+            android:layout_height="60dp"
+            android:text="@string/btn_soustraction"
+            android:textSize="20sp"
+            android:backgroundTint="@color/button_operation"
+            android:layout_marginEnd="8dp"/>
+
+        <Button
+            android:id="@+id/btnMultiplication"
+            android:layout_width="80dp"
+            android:layout_height="60dp"
+            android:text="@string/btn_multiplication"
+            android:textSize="20sp"
+            android:backgroundTint="@color/button_operation"/>
+    </LinearLayout>
+
+    <!-- Affichage du résultat -->
+    <TextView
+        android:id="@+id/tvResultat"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/resultat_initial"
+        android:textSize="32sp"
+        android:textColor="@color/accent"
+        android:textStyle="bold"
+        android:layout_marginBottom="32dp"/>
+
+    <!-- Bouton Générer -->
+    <Button
+        android:id="@+id/btnGenerer"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/btn_generer"
+        android:textSize="20sp"
+        android:backgroundTint="@color/primary"
+        android:paddingStart="32dp"
+        android:paddingEnd="32dp"/>
+
+</LinearLayout>
